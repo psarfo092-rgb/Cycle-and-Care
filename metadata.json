@@ -1,0 +1,6 @@
+{
+  "name": "Cycle & Care",
+  "description": "Offline-first, privacy-focused menstrual health, cycle tracking, wellness, and education app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
